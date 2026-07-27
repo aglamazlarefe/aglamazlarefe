@@ -17,7 +17,7 @@
 ### <span style="color: #FF9D00;">🔬 Research Highlights</span>
 
 > **[Deep RL based TCP Congestion Control](https://arxiv.org/abs/2508.01047)**  
-> 📌 *Currently under review in an international Q3 Journal* | *arXiv:2508.01047*  
+> 📌  *arXiv:2508.01047*  
 > A comprehensive study on optimizing TCP performance utilizing Deep Q-Networks (DQN). The research proposes an intelligent, learning-based approach for dynamic congestion window (cWnd) optimization, significantly reducing Round-Trip Time (RTT) and minimizing packet loss in complex network topologies.
 
 <br>
