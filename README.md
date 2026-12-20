@@ -16,9 +16,19 @@
 
 ### <span style="color: #FF9D00;">🔬 Research Highlights</span>
 
-> **[Deep RL based TCP Congestion Control](https://arxiv.org/abs/2508.01047)**  
-> 📌  *arXiv:2508.01047*  
-> A comprehensive study on optimizing TCP performance utilizing Deep Q-Networks (DQN). The research proposes an intelligent, learning-based approach for dynamic congestion window (cWnd) optimization, significantly reducing Round-Trip Time (RTT) and minimizing packet loss in complex network topologies.
+> **[Deep Reinforcement Learning for TCP Congestion Control in Dynamic Network Environments](https://doi.org/10.1109/ISMSIT70758.2026.11807402)**  
+> 📌  *IEEE ISMSIT 2026 (10th International Symposium on Multidisciplinary Studies and Innovative Technologies), Antalya · DOI: 10.1109/ISMSIT70758.2026.11807402*  
+> A DRL agent that adapts the TCP congestion window in real time using a Dueling Double DQN with LSTM, prioritized experience replay and a 9-feature state. Evaluated in NS-3 on dumbbell, multi-hop and high-BDP topologies under capacity and cross-traffic shocks; in the dumbbell scenario it cuts packet loss by 88% vs. Cubic and 38% vs. NewReno while staying competitive in throughput.
+
+<br>
+
+### <span style="color: #FF9D00;">💻 Open-Source Projects</span>
+
+- **[Polar_NLP](https://github.com/aglamazlarefe/Polar_NLP)**: stylometric + BERTurk decision-support prototype for Turkish Antarctic station logbooks
+- **[renewable_frequency_controll](https://github.com/aglamazlarefe/renewable_frequency_controll)**: TD3 + Safe-AI hybrid DRL for secondary frequency control in renewable microgrids
+- **[DRL-TCP](https://github.com/aglamazlarefe/DRL-TCP)**: DQN-based TCP congestion control in NS-3 ([arXiv:2508.01047](https://arxiv.org/abs/2508.01047))
+- **[gemini-extension](https://github.com/aglamazlarefe/gemini-extension)**: Chrome/Brave side-panel extension integrating Google Gemini
+- **[ss2word](https://github.com/aglamazlarefe/ss2word)**: web app that turns homework screenshots into a single Word (.docx) file
 
 <br>
 
