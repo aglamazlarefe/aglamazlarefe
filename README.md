@@ -7,7 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+Researcher+%26+Developer&repeat=false&hide_cursor=true&duration=1" alt="AI Researcher and Developer" />
 
 <p align="center" style="font-size: 16px; color: #c9d1d9;">
-  <i>A dedicated 12th-grade researcher at Aydın Fen Lisesi, architecting the next generation of network protocols through Deep Reinforcement Learning.</i>
+  <i>Industrial Engineering student at Özyeğin University (full scholarship) and AI researcher, architecting the next generation of network protocols through Deep Reinforcement Learning.</i>
 </p>
 
 </div>
